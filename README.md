@@ -2,7 +2,7 @@
 
 [Português](README-pt.md)
 
-Backend developer. I design and build APIs in Node.js, TypeScript, NestJS and PostgreSQL, from architecture to production operations. I also write Rust and Python.
+Backend engineer. I design and build APIs in Node.js, TypeScript, NestJS and PostgreSQL, from architecture to production operations. I also write Rust and Python.
 
 Co-founder of [ATNexusLab](https://github.com/ATNexusLab), a GitHub organization.
 
@@ -13,9 +13,9 @@ Co-founder of [ATNexusLab](https://github.com/ATNexusLab), a GitHub organization
 
 ### Systems with private code
 
-- [**LogBox**](https://logbox.app.br): multi-tenant package management SaaS for residential buildings, in production. Bun, Elysia, Prisma, PostgreSQL, Redis and Next.js.
+- [**LogBox**](https://logbox.app.br): multi-tenant parcel management SaaS for residential buildings, in production. Bun, Elysia, Prisma, PostgreSQL, Redis and Next.js.
 - [**Casa Nazaré**](https://lojacasanazare.com.br): custom e-commerce platform that replaced a Shopify store, in production. MedusaJS, PostgreSQL, Redis and Next.js.
-- **SIGA**: real-time, geolocated panic alert system for up to 5,000 officers of the Rio de Janeiro State Department of Penal Police. Bun, Express, Prisma and PostGIS, in a hexagonal architecture.
+- **SIGA**: real-time panic alert system with geolocation for up to 5,000 officers of the Rio de Janeiro State Department of Corrections. Bun, Express, Prisma and PostGIS, in a hexagonal architecture.
 
 ### Stack
 
@@ -68,4 +68,4 @@ Co-founder of [ATNexusLab](https://github.com/ATNexusLab), a GitHub organization
 
 [LinkedIn](https://www.linkedin.com/in/theoodawara) · [theoodawara@gmail.com](mailto:theoodawara@gmail.com)
 
-Computer Engineering at Universidade Veiga de Almeida (UVA) · Rio de Janeiro, Brazil
+Computer Engineering at Universidade Veiga de Almeida · Rio de Janeiro, Brazil
